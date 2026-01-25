@@ -1,0 +1,8 @@
+import sys
+
+class MyClass:
+    def __init__(self):
+        self.public_attribute = "I am public"
+
+obj = MyClass()
+print(obj.public_attribute) # Accessible
