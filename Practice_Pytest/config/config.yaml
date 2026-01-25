@@ -1,6 +1,0 @@
-base_url: "https://jsonplaceholder.typicode.com"
-auth_token: "demo_token"
-
-ui:
-  app_url: "https://www.saucedemo.com"
-  browser: "chromium"   # can be chromium, firefox, or webkit

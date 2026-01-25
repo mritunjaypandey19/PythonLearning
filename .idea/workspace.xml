@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7cd56e74-8bfd-4bb0-b483-93bb2e7210cb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/pyvenv.cfg" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2vITHy6G5kRp7ypxVW1q1Gg2T1w" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.pytest in Sample.executor": "Run",
+    "Python.AppCommands.executor": "Run",
+    "Python.Comments.executor": "Run",
+    "Python.Concatination.executor": "Run",
+    "Python.ConditionalStatement.executor": "Run",
+    "Python.ForLoop.executor": "Run",
+    "Python.FormatingTheOutput.executor": "Run",
+    "Python.Inheritence.executor": "Run",
+    "Python.JumpingStatements.executor": "Run",
+    "Python.Operators.executor": "Run",
+    "Python.Program-1.executor": "Run",
+    "Python.RangeFunction.executor": "Run",
+    "Python.SwapNumbers.executor": "Run",
+    "Python.TakingInputFromUser.executor": "Run",
+    "Python.WhileLoop.executor": "Run",
+    "Python.ab.executor": "Run",
+    "Python.animalandbird.executor": "Run",
+    "Python.bird.executor": "Run",
+    "Python.calculator.executor": "Run",
+    "Python.calender.executor": "Run",
+    "Python.chromedrivertest.executor": "Run",
+    "Python.client1.executor": "Run",
+    "Python.commands.executor": "Run",
+    "Python.countVowels.executor": "Run",
+    "Python.datatypes.executor": "Run",
+    "Python.dictionary.executor": "Run",
+    "Python.evenOdd.executor": "Run",
+    "Python.exceptions.executor": "Run",
+    "Python.factorial.executor": "Run",
+    "Python.fileHandling.executor": "Run",
+    "Python.findEleVSfindElems.executor": "Run",
+    "Python.firstTestCase.executor": "Run",
+    "Python.funtions.executor": "Run",
+    "Python.guessTheNumber.executor": "Run",
+    "Python.handleCheckbox.executor": "Run",
+    "Python.implicitwait.executor": "Run",
+    "Python.largestAmong3Numbers.executor": "Run",
+    "Python.leapYear.executor": "Run",
+    "Python.listDemo.executor": "Run",
+    "Python.localGlobalVariable.executor": "Run",
+    "Python.locator3.executor": "Run",
+    "Python.locators.executor": "Run",
+    "Python.locators1.executor": "Run",
+    "Python.loopingStatements.executor": "Run",
+    "Python.multiplicationTable.executor": "Run",
+    "Python.navigationalCommands.executor": "Debug",
+    "Python.operations.executor": "Run",
+    "Python.opps.executor": "Run",
+    "Python.primeNumber.executor": "Run",
+    "Python.reverse.executor": "Run",
+    "Python.setDemo.executor": "Run",
+    "Python.strings.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.textVsgetAttribute.executor": "Run",
+    "Python.tuppleDemo.executor": "Run",
+    "Python.typeOfArguments.executor": "Run",
+    "Python.variables.executor": "Run",
+    "Python.xPathaxes.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.JumpingStatements">
+    <configuration name="ForLoop" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Day3" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Day3/ForLoop.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="JumpingStatements" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Day3" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Day3/JumpingStatements.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest in Sample" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="PythonLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13 (PythonLearning)" />
+      <option name="WORKING_DIRECTORY" value="D:\PythonLearning\Sample" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;D:\\PythonLearning\\Sample&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.JumpingStatements" />
+      <item itemvalue="Python.ForLoop" />
+      <item itemvalue="Python tests.pytest in Sample" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.JumpingStatements" />
+        <item itemvalue="Python.ForLoop" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-d9fa9deec7cb-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7cd56e74-8bfd-4bb0-b483-93bb2e7210cb" name="Changes" comment="" />
+      <created>1743831506801</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743831506801</updated>
+    </task>
+    <servers />
+  </component>
+</project>
