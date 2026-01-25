@@ -1,7 +1,14 @@
 {
+    "typescript.inlayHints.variableTypes.enabled": true,
     "python.testing.pytestArgs": [
-        "Automation"
+        "BDD-Pytest-Playwright"
     ],
     "python.testing.unittestEnabled": false,
-    "python.testing.pytestEnabled": true
+    "python.testing.pytestEnabled": true,
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "windsurf": true,
+        "cursor-global": true,
+        "cursor-workspace": true
+    }
 }
